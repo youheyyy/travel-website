@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TravelViet - Giới Thiệu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden antialiased">
+    <div class="relative flex min-h-screen w-full flex-col">
+        <!-- Top Navigation -->
+        <header
+            class="sticky top-0 z-50 flex items-center justify-between border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 md:px-10">
+            <div class="flex items-center gap-4">
+                <div class="flex items-center justify-center text-primary">
+                    <span class="material-symbols-outlined text-3xl">travel_explore</span>
+                </div>
+                <h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-white">
+                    TravelViet</h2>
+            </div>
+            <div class="hidden md:flex flex-1 justify-end gap-8">
+                <nav class="flex items-center gap-6 lg:gap-9">
+                    <a class="text-sm font-medium leading-normal text-slate-900 dark:text-slate-200 hover:text-primary transition-colors"
+                        href="#">Trang chủ</a>
+                    <a class="text-sm font-medium leading-normal text-slate-900 dark:text-slate-200 hover:text-primary transition-colors"
+                        href="#">Tour trong nước</a>
+                    <a class="text-sm font-medium leading-normal text-slate-900 dark:text-slate-200 hover:text-primary transition-colors"
+                        href="#">Tour quốc tế</a>
+                    <a class="text-sm font-medium leading-normal text-primary hover:text-primary transition-colors font-bold"
+                        href="#">Giới thiệu</a>
+                    <a class="text-sm font-medium leading-normal text-slate-900 dark:text-slate-200 hover:text-primary transition-colors"
+                        href="#">Liên hệ</a>
+                </nav>
+                <div class="flex gap-2">
+                    <button
+                        class="flex h-10 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-bold leading-normal tracking-[0.015em] text-white transition-opacity hover:opacity-90">
+                        <span class="truncate">Đặt tour ngay</span>
+                    </button>
+                    <button
+                        class="flex h-10 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800 px-4 text-sm font-bold leading-normal tracking-[0.015em] text-slate-900 dark:text-white transition-colors hover:bg-slate-200 dark:hover:bg-slate-700">
+                        <span class="truncate">Đăng nhập</span>
+                    </button>
+                </div>
+            </div>
+            <div class="md:hidden text-slate-900 dark:text-white">
+                <span class="material-symbols-outlined cursor-pointer">menu</span>
+            </div>
+        </header>
+        <!-- Hero Section -->
+        <section class="relative flex flex-col justify-center overflow-hidden bg-slate-900 py-20 md:py-32">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-60"
+                data-alt="Scenic mountain landscape with a traveler overlooking a valley at sunset"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAUByLdNbv4c6s8uJSRJQpAA5qQKwbwJHvTFbrE4MaUqyLI3breDjyUCfcePSjt_0wOhgoxsKO9prTtb7TICbW7P7pw4aKloSlPQnLKnXWbUUg5QXbntXHQtg2RjO_EhUMV0dX3aapZ8a3JUf8dIIhrV6mUoFgxVGZwRz7W0QZEmKfOBT9aSeuKsFQV3MYmF_zP-QXBL0o81-lXnBy0qKCOi-ClOAjvxO8UZS8GwCRz4F1ybteFaK3vXVnrqPkbiz6BSW9mRrsok3JC");'>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+            <div class="relative z-10 mx-auto max-w-4xl px-4 text-center">
+                <h1
+                    class="mb-4 text-4xl font-black leading-tight tracking-tight text-white md:text-6xl lg:leading-[1.1]">
+                    Mang Thế Giới Đến Tầm Tay Bạn
+                </h1>
+                <p class="mb-8 text-lg font-medium text-slate-200 md:text-xl">
+                    Khám phá những điểm đến tuyệt vời và trải nghiệm văn hóa độc đáo cùng chúng tôi. Chúng tôi kiến tạo
+                    những hành trình không thể nào quên.
+                </p>
+                <button
+                    class="inline-flex h-12 items-center justify-center rounded-lg bg-primary px-8 text-base font-bold text-white shadow-lg transition-transform hover:scale-105 hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+                    Bắt đầu hành trình
+                </button>
+            </div>
+        </section>
+        <!-- Feature Section (About Us) -->
+        <section class="bg-white dark:bg-slate-900 py-16 px-4 md:px-10 lg:px-20">
+            <div class="mx-auto max-w-6xl">
+                <div class="flex flex-col gap-10">
+                    <div class="flex flex-col gap-4 text-center md:text-left">
+                        <h2 class="text-3xl font-bold leading-tight text-slate-900 dark:text-white md:text-4xl">
+                            Về Chúng Tôi
+                        </h2>
+                        <p
+                            class="max-w-3xl text-base font-normal leading-relaxed text-slate-600 dark:text-slate-300 md:text-lg">
+                            Được thành lập vào năm 2010, TravelViet bắt đầu với niềm đam mê bất tận về việc khám phá
+                            những vùng đất mới. Chúng tôi tin rằng du lịch không chỉ là đi lại, mà là sự kết nối sâu sắc
+                            giữa con người, thiên nhiên và văn hóa bản địa.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+                        <!-- Mission -->
+                        <div
+                            class="flex flex-col gap-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-6 transition-shadow hover:shadow-md">
+                            <div
+                                class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-blue-100 dark:bg-blue-900 text-primary">
+                                <span class="material-symbols-outlined">public</span>
+                            </div>
+                            <div>
+                                <h3 class="mb-2 text-xl font-bold text-slate-900 dark:text-white">Sứ Mệnh</h3>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Kết nối các nền văn hóa và mang
+                                    lại trải nghiệm chân thực, đáng nhớ nhất cho mọi du khách trên toàn thế giới.</p>
+                            </div>
+                        </div>
+                        <!-- Vision -->
+                        <div
+                            class="flex flex-col gap-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-6 transition-shadow hover:shadow-md">
+                            <div
+                                class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-blue-100 dark:bg-blue-900 text-primary">
+                                <span class="material-symbols-outlined">visibility</span>
+                            </div>
+                            <div>
+                                <h3 class="mb-2 text-xl font-bold text-slate-900 dark:text-white">Tầm Nhìn</h3>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Trở thành công ty du lịch bền vững
+                                    hàng đầu tại Việt Nam và khu vực, tiên phong trong du lịch xanh.</p>
+                            </div>
+                        </div>
+                        <!-- Core Values -->
+                        <div
+                            class="flex flex-col gap-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-6 transition-shadow hover:shadow-md">
+                            <div
+                                class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-blue-100 dark:bg-blue-900 text-primary">
+                                <span class="material-symbols-outlined">favorite</span>
+                            </div>
+                            <div>
+                                <h3 class="mb-2 text-xl font-bold text-slate-900 dark:text-white">Giá Trị Cốt Lõi</h3>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Sự trung thực, niềm đam mê khám
+                                    phá và luôn đặt sự an toàn, hài lòng của khách hàng lên hàng đầu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Stats Section -->
+        <section class="border-y border-slate-200 dark:border-slate-800 bg-background-light dark:bg-slate-950 py-12">
+            <div class="mx-auto max-w-6xl px-4 md:px-10">
+                <div class="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-8">
+                    <div class="flex flex-col items-center gap-2 rounded-lg p-4 text-center">
+                        <p class="text-3xl font-black text-primary md:text-4xl">50+</p>
+                        <p class="text-sm font-medium text-slate-600 dark:text-slate-400">Quốc gia</p>
+                    </div>
+                    <div class="flex flex-col items-center gap-2 rounded-lg p-4 text-center">
+                        <p class="text-3xl font-black text-primary md:text-4xl">10k+</p>
+                        <p class="text-sm font-medium text-slate-600 dark:text-slate-400">Khách hàng hài lòng</p>
+                    </div>
+                    <div class="flex flex-col items-center gap-2 rounded-lg p-4 text-center">
+                        <p class="text-3xl font-black text-primary md:text-4xl">15+</p>
+                        <p class="text-sm font-medium text-slate-600 dark:text-slate-400">Năm kinh nghiệm</p>
+                    </div>
+                    <div class="flex flex-col items-center gap-2 rounded-lg p-4 text-center">
+                        <p class="text-3xl font-black text-primary md:text-4xl">200+</p>
+                        <p class="text-sm font-medium text-slate-600 dark:text-slate-400">Đối tác toàn cầu</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Team Section -->
+        <section class="bg-white dark:bg-slate-900 py-16 px-4 md:px-10">
+            <div class="mx-auto max-w-6xl">
+                <div class="mb-10 text-center">
+                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Đội Ngũ Lãnh Đạo</h2>
+                    <p class="mt-2 text-slate-600 dark:text-slate-400">Những người dẫn đường tận tâm và giàu kinh nghiệm
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+                    <!-- Team Member 1 -->
+                    <div class="group flex flex-col items-center text-center">
+                        <div
+                            class="mb-4 h-48 w-48 overflow-hidden rounded-full border-4 border-slate-100 dark:border-slate-800 shadow-sm">
+                            <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+                                data-alt="Portrait of Nguyen Van A, CEO in a suit"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuACKQqVZGuf7Xa6fngQiUi0_EAxbX5pzQafI6ExYHPcgMa8mXIgYKCjBPqF7f_e9PaUyLKeGRFExJR2Exsyd7TVga8MF7sSj5KcA5AclBHHY1-L4mvK7_DGPekxkjyXfjk37rUeeREETTALS61wEJ-j2B0SIa2eCatX28Ew5oOyilIEUtaiqCV0CGSdUL8MOyMcmuwOMC0i0l3lPR34A9AnhJGKDW8fMdT0HuR-EkVACxeaZBV9LAGHStsMP3P4jUgByZsAYnb-wVsQ" />
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Nguyễn Văn A</h3>
+                        <p class="text-sm font-medium text-primary">Founder &amp; CEO</p>
+                        <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">15 năm kinh nghiệm điều hành du lịch
+                            quốc tế.</p>
+                    </div>
+                    <!-- Team Member 2 -->
+                    <div class="group flex flex-col items-center text-center">
+                        <div
+                            class="mb-4 h-48 w-48 overflow-hidden rounded-full border-4 border-slate-100 dark:border-slate-800 shadow-sm">
+                            <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+                                data-alt="Portrait of Tran Thi B, Operations Manager smiling"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnRKiJmNyrmdQrS8hy6aerYoyNG72Q8CEGMnUVXYamfDb7ui0Q85t1-auNdCZSF99rwWQxePKy5wT34shnhULmZ-0qNp-voqINFZDMaH63Xk9EQFdpISJGQ3oXVzdkPHDpDoL6wJG7Po9JWJ2h5p6Z1OtUBSC-nNzfdyPtJeMT6g0SXctiiW06MTBaMPorwiYIPZCqOkbYNNrwbCS-4U2INRdzIbIy_sup6Ir5v5yT1CB18E8ADDTckYAHu8La4Y3aC7TPMe16rlMD" />
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Trần Thị B</h3>
+                        <p class="text-sm font-medium text-primary">Giám đốc Vận hành</p>
+                        <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Chuyên gia về logistic và trải nghiệm
+                            khách hàng.</p>
+                    </div>
+                    <!-- Team Member 3 -->
+                    <div class="group flex flex-col items-center text-center">
+                        <div
+                            class="mb-4 h-48 w-48 overflow-hidden rounded-full border-4 border-slate-100 dark:border-slate-800 shadow-sm">
+                            <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+                                data-alt="Portrait of Le Van C, Head of Guide wearing casual clothes"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlKKPSOmtJ4r9hlGLiYXvGys_ulymgCtJ7G1M-z7GMJb7zlFSgkJPgGJ1Mkn5pxZOZm5-6FbrbW9DB-4LuCLoQiFRLfxOOtsl3y7yBMyF6Pkqz1qMwrIg94iflGEICC62KqHwkjrkyXVsGYc_2tHqOfkxdZtfeSBo9R2olZ-SxCsGrrZGFllbCv1LbvhH7oNNp644Iz4_XX_kjDkMM_4PQTuegDwwRVkxbZL_hzjSGYYl5nSJYC5VZzBwL0mOnyTiFUCEn5_bTDvM-" />
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Lê Văn C</h3>
+                        <p class="text-sm font-medium text-primary">Trưởng nhóm Hướng dẫn viên</p>
+                        <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Người kể chuyện với vốn hiểu biết văn
+                            hóa sâu rộng.</p>
+                    </div>
+                    <!-- Team Member 4 -->
+                    <div class="group flex flex-col items-center text-center">
+                        <div
+                            class="mb-4 h-48 w-48 overflow-hidden rounded-full border-4 border-slate-100 dark:border-slate-800 shadow-sm">
+                            <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+                                data-alt="Portrait of Pham Thi D, Marketing Director"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXMmU4qc5bSlijxV3vLpTPYJPWf_kZmbWBVLUEfGrCdPa9khGs4Gx9BhTxXiWCdSXQ2Sc7-CuNRSgFLYcatnvpf0pCNw5pEvLkXxdRonGo4y_mZgh_AqMptGkq3c48qlaNv7ajQNcL1iZCMFVvP39ZGWmVPtxIkBQAzWHMyj8yc13DU-XCETmoyHINUYCrmRV6au18_56VrJgzTIbqXftr047MyukUYkkktnJVR59XUnjHNfJn1GK04aC6ZSa0zYmtNY8pQf3V-0cr" />
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Phạm Thị D</h3>
+                        <p class="text-sm font-medium text-primary">Giám đốc Marketing</p>
+                        <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Sáng tạo nội dung và kết nối cộng
+                            đồng du lịch.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonials Section -->
+        <section class="bg-background-light dark:bg-slate-950 py-16 px-4 md:px-10">
+            <div class="mx-auto max-w-6xl">
+                <div class="mb-12 flex flex-col items-center justify-between gap-4 md:flex-row">
+                    <div>
+                        <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Khách Hàng Nói Gì?</h2>
+                        <p class="mt-2 text-slate-600 dark:text-slate-400">Những chia sẻ chân thực từ những người đã
+                            trải nghiệm</p>
+                    </div>
+                    <button
+                        class="flex items-center gap-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2 text-sm font-bold text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700">
+                        <span>Xem tất cả đánh giá</span>
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+                    <!-- Review 1 -->
+                    <div
+                        class="flex flex-col justify-between rounded-xl bg-white dark:bg-slate-900 p-6 shadow-sm border border-slate-100 dark:border-slate-800">
+                        <div>
+                            <div class="mb-4 flex text-yellow-400">
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                            </div>
+                            <p class="mb-6 italic text-slate-700 dark:text-slate-300">"Chuyến đi Hà Giang tuyệt vời nhất
+                                đời tôi! Cảm ơn TravelViet đã lo chu đáo từ A đến Z. Hướng dẫn viên rất nhiệt tình và am
+                                hiểu."</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img class="h-10 w-10 rounded-full object-cover" data-alt="Avatar of customer Hoang Minh"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlP7fiN5BomO8WbI4PN26Q0MQ27VLTFBsgXPSy-9jfRNG2A1fstqLcMtL17V8iifzSgD7Mbul7bNrR1DnthM7C0nR4c9jhpVJOd4foGUmZITZ966CRTI_xiblVjK9DXNK_GeUDkURDvUWGQDFKyj4ZN9jv_m99KvSDIRTG5aHPExh_yFc1U-_-ybruMAl57wNPj99ZpQfXZEbOcFanWloOVeN1ug_7Hpfh9hqSLcbrLwU4X0vxncwIAfusPz7G9yD_7AsNoUsT1HFH" />
+                            <div>
+                                <p class="text-sm font-bold text-slate-900 dark:text-white">Hoàng Minh</p>
+                                <p class="text-xs text-slate-500">Tour Hà Giang</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div
+                        class="flex flex-col justify-between rounded-xl bg-white dark:bg-slate-900 p-6 shadow-sm border border-slate-100 dark:border-slate-800">
+                        <div>
+                            <div class="mb-4 flex text-yellow-400">
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star_half</span>
+                            </div>
+                            <p class="mb-6 italic text-slate-700 dark:text-slate-300">"Dịch vụ rất chuyên nghiệp. Khách
+                                sạn đẹp, đồ ăn ngon. Gia đình mình đã có kỳ nghỉ hè đáng nhớ tại Đà Nẵng. Sẽ ủng hộ lần
+                                sau."</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img class="h-10 w-10 rounded-full object-cover" data-alt="Avatar of customer Lan Anh"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV1G3k1G20fjVumVoNFPRd-NbilNWFX4FzDcZAsIraUmApYz1wJTnBR2BckYfnMTq9uPUEgerLjqBIXIZrxlbPwAQCEssEYmCgxcp-dGp_fDMTpKrQljfEkQla9alDX82Bf419CcPyA8Zez7b-REA2Lu-Z6MtQeH3S1FGA2ZsqbmBpSn9VAbJOpKT8651YcPIiDFEu-NwOv_TZw7SfgGsf6DaF4DRusWCSgScSh_YaIMxt0OwS-nkLyPOzcbpSifIe8h6BAetcJz8b" />
+                            <div>
+                                <p class="text-sm font-bold text-slate-900 dark:text-white">Lan Anh</p>
+                                <p class="text-xs text-slate-500">Tour Đà Nẵng</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div
+                        class="flex flex-col justify-between rounded-xl bg-white dark:bg-slate-900 p-6 shadow-sm border border-slate-100 dark:border-slate-800">
+                        <div>
+                            <div class="mb-4 flex text-yellow-400">
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                                <span class="material-symbols-outlined fill-current text-sm">star</span>
+                            </div>
+                            <p class="mb-6 italic text-slate-700 dark:text-slate-300">"Mình đi tour Thái Lan 5 ngày 4
+                                đêm. Mọi thứ đều vượt mong đợi. Giá cả hợp lý so với chất lượng dịch vụ nhận được."</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img class="h-10 w-10 rounded-full object-cover" data-alt="Avatar of customer Tuan Kiet"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLk89MsWYwTFgpkbbNkzfhRSWBy15IUWMGLj08SDiQJ1Sb3nwUXynmK-HqmAZeUwjLsiUOoAHb-TVBEIIrH3hvjxJe_3xYlVjoq9Ltd4fY1KTivdsxt8PjtoK3ZX6ac6HLBZXt3m2LaSIYWUWgqcVY1wBo_PzwmIP0MY3p_UV-k2Py0yU0P6K6epBUu7QQxfEcvwiU-Uf6hkP14Q4cUvPk3MWfHFe3plyCHC50r5Vfzjb1cuHxEyjVy8s4_bx55c30njdtUerPaDyr" />
+                            <div>
+                                <p class="text-sm font-bold text-slate-900 dark:text-white">Tuấn Kiệt</p>
+                                <p class="text-xs text-slate-500">Tour Thái Lan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Newsletter -->
+        <section class="bg-primary py-16 px-4 md:px-10 text-white">
+            <div class="mx-auto flex max-w-4xl flex-col items-center text-center">
+                <h2 class="mb-4 text-3xl font-bold md:text-4xl">Sẵn Sàng Cho Chuyến Đi Tiếp Theo?</h2>
+                <p class="mb-8 text-lg opacity-90">Đăng ký nhận bản tin để không bỏ lỡ các ưu đãi du lịch hấp dẫn nhất.
+                </p>
+                <div class="flex w-full max-w-md flex-col gap-3 sm:flex-row">
+                    <input
+                        class="flex-1 rounded-lg border-none px-4 py-3 text-slate-900 focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary"
+                        placeholder="Nhập email của bạn" type="email" />
+                    <button
+                        class="rounded-lg bg-slate-900 px-6 py-3 font-bold text-white transition-colors hover:bg-slate-800">Đăng
+                        ký</button>
+                </div>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer
+            class="bg-white dark:bg-slate-900 pt-16 pb-8 px-4 md:px-10 border-t border-slate-200 dark:border-slate-800">
+            <div class="mx-auto max-w-6xl">
+                <div class="grid grid-cols-1 gap-10 md:grid-cols-4 lg:gap-20">
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center gap-2 text-primary">
+                            <span class="material-symbols-outlined text-3xl">travel_explore</span>
+                            <span class="text-xl font-bold text-slate-900 dark:text-white">TravelViet</span>
+                        </div>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Kết nối đam mê, kiến tạo hành trình. Đồng
+                            hành cùng bạn trên mọi nẻo đường.</p>
+                        <div class="flex gap-4 mt-2">
+                            <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                    class="material-symbols-outlined">public</span></a>
+                            <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                    class="material-symbols-outlined">mail</span></a>
+                            <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                    class="material-symbols-outlined">call</span></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white">Về
+                            chúng tôi</h4>
+                        <ul class="flex flex-col gap-3 text-sm text-slate-500 dark:text-slate-400">
+                            <li><a class="hover:text-primary transition-colors" href="#">Câu chuyện thương hiệu</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Đội ngũ</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Tuyển dụng</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Blog du lịch</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white">Hỗ
+                            trợ</h4>
+                        <ul class="flex flex-col gap-3 text-sm text-slate-500 dark:text-slate-400">
+                            <li><a class="hover:text-primary transition-colors" href="#">Trung tâm trợ giúp</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Chính sách bảo mật</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Điều khoản sử dụng</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white">Liên
+                            hệ</h4>
+                        <ul class="flex flex-col gap-3 text-sm text-slate-500 dark:text-slate-400">
+                            <li class="flex items-start gap-2">
+                                <span class="material-symbols-outlined text-lg mt-0.5">location_on</span>
+                                <span>123 Đường ABC, Quận 1, TP. Hồ Chí Minh</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-lg">phone</span>
+                                <span>1900 123 456</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-lg">mail</span>
+                                <span>support@travelviet.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="mt-16 border-t border-slate-100 dark:border-slate-800 pt-8 text-center text-sm text-slate-400">
+                    <p>© 2023 TravelViet. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

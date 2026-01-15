@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Travel Blog</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark text-[#111418] dark:text-white font-display overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f2f4] dark:border-b-[#2a3441] bg-white dark:bg-[#1a2634] px-10 py-3 shadow-sm">
+<div class="flex items-center gap-4 text-[#111418] dark:text-white">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">public</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Travel Blog</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden lg:flex items-center gap-9">
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Trang chủ</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Tours</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Giới thiệu</a>
+<a class="text-primary text-sm font-bold leading-normal" href="#">Blog</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Liên hệ</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Đăng nhập</span>
+</button>
+</div>
+</header>
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+<!-- Hero Section -->
+<div class="@container mb-8">
+<div class="@[480px]:p-4 p-0">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 rounded-xl items-start justify-end px-4 pb-10 @[480px]:px-10 shadow-lg relative overflow-hidden group" data-alt="Breathtaking view of Vietnamese mountains and terraced rice fields" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBEiluuHpQAG88lBAMSnWL3H48nUp_m70yJppJ1IocKVEPHrOHhFA2VYEVqrW9ygai7n3GaA6MOqVcWMpIeOfUDeD-gTig-wX2Xj7876Atua1IPk9618jHl_pkCuKYnftbPfTpiZlCpxRFpvXAMe5gZ9_fdQHYsS-ytpnrlj9ZfjoIuE8iVHAI1FAORp9NwsNaefcjWSW6gPY3FT8sLkHOA0DFRwUEykjLGG8Q92wyEbpQ4579npF7yy_qMsU-2lTjWxw-G3xu6t3vK");'>
+<div class="flex flex-col gap-4 text-left z-10 max-w-3xl">
+<span class="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full w-fit">Nổi bật</span>
+<h1 class="text-white text-3xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] drop-shadow-md">
+                                    10 Điểm Đến Bí Ẩn Tại Việt Nam Bạn Phải Ghé Thăm Năm 2024
+                                </h1>
+<h2 class="text-gray-200 text-sm font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-relaxed max-w-2xl drop-shadow-sm">
+                                    Khám phá vẻ đẹp hoang sơ của những điểm đến bí mật tại Việt Nam trước khi đám đông kéo đến. Từ những hang động kỳ vĩ đến những hòn đảo vắng người.
+                                </h2>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary hover:bg-blue-600 transition-colors text-white text-base font-bold leading-normal tracking-[0.015em] z-10 shadow-md">
+<span class="truncate">Đọc ngay</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Search and Filter Toolbar -->
+<div class="flex flex-col lg:flex-row gap-4 px-4 py-4 mb-8 items-start lg:items-center justify-between bg-white dark:bg-[#1a2634] rounded-xl shadow-sm border border-[#e5e7eb] dark:border-[#2a3441]">
+<!-- Search -->
+<div class="flex w-full lg:w-1/3">
+<label class="flex flex-col w-full h-12">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full border border-[#dbe0e6] dark:border-[#404b5a] focus-within:border-primary transition-colors">
+<div class="text-[#617589] dark:text-gray-400 flex bg-transparent items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-[#617589] px-4 rounded-l-none pl-2 text-base font-normal leading-normal" placeholder="Tìm kiếm bài viết, điểm đến..." value=""/>
+</div>
+</label>
+</div>
+<!-- Categories (Chips) -->
+<div class="flex gap-2 overflow-x-auto pb-2 lg:pb-0 w-full lg:w-auto scrollbar-hide">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary text-white pl-4 pr-4 transition-transform hover:scale-105">
+<p class="text-sm font-bold leading-normal">Tất cả</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#f0f2f4] dark:bg-[#2a3441] hover:bg-[#e0e2e4] dark:hover:bg-[#354050] pl-4 pr-4 transition-colors">
+<p class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal">Trong nước</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#f0f2f4] dark:bg-[#2a3441] hover:bg-[#e0e2e4] dark:hover:bg-[#354050] pl-4 pr-4 transition-colors">
+<p class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal">Quốc tế</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#f0f2f4] dark:bg-[#2a3441] hover:bg-[#e0e2e4] dark:hover:bg-[#354050] pl-4 pr-4 transition-colors">
+<p class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal">Mẹo du lịch</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#f0f2f4] dark:bg-[#2a3441] hover:bg-[#e0e2e4] dark:hover:bg-[#354050] pl-4 pr-4 transition-colors">
+<p class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal">Ẩm thực</p>
+</button>
+</div>
+<!-- Sort -->
+<div class="flex w-full lg:w-auto min-w-[160px]">
+<div class="relative w-full">
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white dark:bg-[#2a3441] focus:outline-0 focus:ring-0 border border-[#dbe0e6] dark:border-[#404b5a] bg-white h-12 pl-4 pr-10 text-sm font-normal leading-normal cursor-pointer">
+<option value="newest">Mới nhất</option>
+<option value="popular">Phổ biến nhất</option>
+<option value="oldest">Cũ nhất</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#617589]">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Blog Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4 mb-16">
+<!-- Article 1 -->
+<article class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative w-full aspect-[16/10] overflow-hidden rounded-xl">
+<img alt="" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110" data-alt="Hiker standing on a mountain peak looking at clouds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn0EkMLoWZ_4E9JMSgsldjIjJ3oppuHZ_AGJFso6hlwpOAYoCE09xKdZYUaUXaAOh9rCG1ZZ_2c-L0trBYfwBAcnvpwJQPUFePMHY9cSFyRHdA5RLVkY8OM0hqRDJY_9f3qQU_6z_7B-3-eLsegtBRIrNmk7V3qoju25kDI9QCF2kOKC-rd53N2v-NPU7bzdoyW1m1clmeaCom_QD8ZkmNm-qw8eZDdlrcPP-ZBD6oH2V-1oE8lKqOaHTNrijAlHuAJavAbjM30rBM"/>
+<div class="absolute top-3 left-3 bg-white/90 dark:bg-black/70 backdrop-blur-sm px-3 py-1 rounded-md">
+<span class="text-xs font-bold text-[#111418] dark:text-white uppercase tracking-wide">Trải nghiệm</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-sm text-[#617589] dark:text-gray-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">calendar_today</span> 12 Tháng 5, 2024</span>
+<span>•</span>
+<span>Bởi Minh Anh</span>
+</div>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors leading-snug">
+                                Hành trình phượt Tây Bắc: Những cung đường không thể bỏ lỡ
+                            </h3>
+<p class="text-[#3c4a57] dark:text-gray-300 text-sm leading-relaxed line-clamp-2">
+                                Khám phá vẻ đẹp hùng vĩ của núi rừng Tây Bắc qua những con đèo hiểm trở nhưng đầy thơ mộng. Một trải nghiệm không dành cho người yếu tim.
+                            </p>
+<a class="inline-flex items-center gap-1 text-primary font-bold text-sm mt-1 hover:underline" href="#">
+                                Đọc thêm <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 2 -->
+<article class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative w-full aspect-[16/10] overflow-hidden rounded-xl">
+<img alt="" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110" data-alt="Sunny tropical beach with palm trees and clear blue water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa6fD_RZXizMBhIg6MusKGZQNKzyyJ5AYr_Dohvq2jZmTM2XUnzdmAKHC-ye-WRbo8sQSeF6YiPR0J3Gl0KYlI9Jb6GiM7z34bQUI-BVJJEELosMvOyLTKQIITd5-8v2SH61IoxUhLI9eiEbi_VwlqFwDxVCZkw_ktplCHFZmzbW8Rqcgpa0dU0gtV5mWUoxO5mhYdPPcQb3URaGbt_s4_PBKCrP0Hk9yrZHnsbtutlqQ_aKaj3zRlXu02rFbsks1h7xKUpVAcSfnF"/>
+<div class="absolute top-3 left-3 bg-white/90 dark:bg-black/70 backdrop-blur-sm px-3 py-1 rounded-md">
+<span class="text-xs font-bold text-[#111418] dark:text-white uppercase tracking-wide">Điểm đến</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-sm text-[#617589] dark:text-gray-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">calendar_today</span> 10 Tháng 5, 2024</span>
+<span>•</span>
+<span>Bởi Tuấn Vũ</span>
+</div>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors leading-snug">
+                                Mùa hè Đà Nẵng: Cẩm nang du lịch từ A-Z
+                            </h3>
+<p class="text-[#3c4a57] dark:text-gray-300 text-sm leading-relaxed line-clamp-2">
+                                Tận hưởng mùa hè rực rỡ tại thành phố đáng sống nhất Việt Nam. Những bãi biển đẹp, ẩm thực ngon và con người thân thiện.
+                            </p>
+<a class="inline-flex items-center gap-1 text-primary font-bold text-sm mt-1 hover:underline" href="#">
+                                Đọc thêm <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 3 -->
+<article class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative w-full aspect-[16/10] overflow-hidden rounded-xl">
+<img alt="" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110" data-alt="Delicious Vietnamese pho soup in a bowl with chopsticks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-1x2CasY4IQrMFG9uFRQoohGlWG3LCIahV7QonG4ERjEQjte1D8nFqtA4JkpaZ2GSZRa4baCaYMaisJQkDRJT9VXAuqzQiuFH22AaGlHy3P4irsyT60O57DqVWzj2NXy3i8JVCFZse_n57hnOj0EQapsWOeYRZ__quJdivSc6ZL5tLUBVSuU1nTOBbW8BuJgevWjMbG1lyIAR8aBJ6kkAKOEvAXEtfyfZLqCpr4PP0X4j35afAUoUXcxqjZHp8aRovfNJd8IN-RaV"/>
+<div class="absolute top-3 left-3 bg-white/90 dark:bg-black/70 backdrop-blur-sm px-3 py-1 rounded-md">
+<span class="text-xs font-bold text-[#111418] dark:text-white uppercase tracking-wide">Ẩm thực</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-sm text-[#617589] dark:text-gray-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">calendar_today</span> 08 Tháng 5, 2024</span>
+<span>•</span>
+<span>Bởi Lan Hương</span>
+</div>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors leading-snug">
+                                Food Tour Hà Nội: Ăn gì với 100k?
+                            </h3>
+<p class="text-[#3c4a57] dark:text-gray-300 text-sm leading-relaxed line-clamp-2">
+                                Khám phá thiên đường ẩm thực đường phố Hà Nội với chi phí cực rẻ. Những quán ăn ngon nức tiếng mà chỉ dân bản địa mới biết.
+                            </p>
+<a class="inline-flex items-center gap-1 text-primary font-bold text-sm mt-1 hover:underline" href="#">
+                                Đọc thêm <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 4 -->
+<article class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative w-full aspect-[16/10] overflow-hidden rounded-xl">
+<img alt="" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110" data-alt="Solo traveler looking at a map in a foreign city" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg5-WNBgKvWW1-glBDuTy0k-iuColhKDqNiaHuu0QpWFwheqbtGgKmzIUG9dziDYiDaPa7epA_m5L81MVKmp3zTDKO1LqXssadhtOoztwq66aj5FIVw1wb9pqTOfBzXKckZWmU1--TCfP4Z7jbThj43uQ5plHOW4PNpWm0ETG0LztZfnlm8yRcjCQ9-pyRxahmmhgf3ArIvqxyiFZdOAvvkW5CnUKehHYObE4yUOm0O05MTxt_kRXEp-Om2EwitZvVYjgM9NLwSiLc"/>
+<div class="absolute top-3 left-3 bg-white/90 dark:bg-black/70 backdrop-blur-sm px-3 py-1 rounded-md">
+<span class="text-xs font-bold text-[#111418] dark:text-white uppercase tracking-wide">Mẹo du lịch</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-sm text-[#617589] dark:text-gray-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">calendar_today</span> 05 Tháng 5, 2024</span>
+<span>•</span>
+<span>Bởi Hoàng Nam</span>
+</div>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors leading-snug">
+                                Chuẩn bị gì cho chuyến du lịch một mình đầu tiên?
+                            </h3>
+<p class="text-[#3c4a57] dark:text-gray-300 text-sm leading-relaxed line-clamp-2">
+                                Solo travel đang là xu hướng. Hãy trang bị cho mình những kỹ năng và hành trang cần thiết để có một chuyến đi an toàn và thú vị.
+                            </p>
+<a class="inline-flex items-center gap-1 text-primary font-bold text-sm mt-1 hover:underline" href="#">
+                                Đọc thêm <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 5 -->
+<article class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative w-full aspect-[16/10] overflow-hidden rounded-xl">
+<img alt="" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110" data-alt="Traditional Japanese temple surrounded by cherry blossoms" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB_JXRKnMp_GBRL_z-RfNn_WxU00CTk9_A4nSX0-cDhsu4bRZvzohFrVlb9_NXYokGj4qSsOIw6FsCQOnelDK9BJoFaijK9yzIECqW5lAxfLE_6VOO-q_i7hrQUL80Cq5h-N1UiXG5e0GYezErj9mLUtZmjokxZxV3GfGHLQnN_1ezvYiLZhp9Z-rJIh9z4c3QiGxi2PIIuDADdMFvQb3meU_JV1N2aX3GQrvOj9Ik4jIufH2Edd6fzSmm4PY-fD6FtooaXScnPxfR"/>
+<div class="absolute top-3 left-3 bg-white/90 dark:bg-black/70 backdrop-blur-sm px-3 py-1 rounded-md">
+<span class="text-xs font-bold text-[#111418] dark:text-white uppercase tracking-wide">Quốc tế</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-sm text-[#617589] dark:text-gray-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">calendar_today</span> 01 Tháng 5, 2024</span>
+<span>•</span>
+<span>Bởi Mai Chi</span>
+</div>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors leading-snug">
+                                Ngắm hoa anh đào tại Nhật Bản: Thời điểm đẹp nhất
+                            </h3>
+<p class="text-[#3c4a57] dark:text-gray-300 text-sm leading-relaxed line-clamp-2">
+                                Kinh nghiệm săn hoa anh đào tại xứ sở mặt trời mọc. Những địa điểm ngắm hoa đẹp nhất mà ít du khách biết đến.
+                            </p>
+<a class="inline-flex items-center gap-1 text-primary font-bold text-sm mt-1 hover:underline" href="#">
+                                Đọc thêm <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 6 -->
+<article class="flex flex-col gap-4 group cursor-pointer">
+<div class="relative w-full aspect-[16/10] overflow-hidden rounded-xl">
+<img alt="" class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110" data-alt="People traveling inside a bus looking out the window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9gRm2pBL2unBoIrQASQaMXr0NXk27ulYsDGJAiTYsOwOqGmfUu3QgPRXe4PRuxht0PfdgjcG74gM4KFJH-KcdIzJ5N8NoyKFQzjuhPzsksse7rkD9s6wH2ciu_mJKEfWp6VV0Yi1z6SmFEQxgRG8qIuqN1buSBg1DxL3b0updY0Ww98ZEMlcgVN8wlVWygAcwfPPW1F4I3JgL9IAIL85m_fw3lMmJ0puvQ0a9MR_GSIqBJFoUelsrBkfPo_dH4JbR0wlnpYXIjIuy"/>
+<div class="absolute top-3 left-3 bg-white/90 dark:bg-black/70 backdrop-blur-sm px-3 py-1 rounded-md">
+<span class="text-xs font-bold text-[#111418] dark:text-white uppercase tracking-wide">Mẹo du lịch</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-sm text-[#617589] dark:text-gray-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">calendar_today</span> 28 Tháng 4, 2024</span>
+<span>•</span>
+<span>Bởi Đức Anh</span>
+</div>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors leading-snug">
+                                Cách đặt vé máy bay và khách sạn giá rẻ
+                            </h3>
+<p class="text-[#3c4a57] dark:text-gray-300 text-sm leading-relaxed line-clamp-2">
+                                Những bí kíp săn vé 0 đồng và đặt phòng khách sạn 5 sao với giá bình dân. Tiết kiệm chi phí để trải nghiệm nhiều hơn.
+                            </p>
+<a class="inline-flex items-center gap-1 text-primary font-bold text-sm mt-1 hover:underline" href="#">
+                                Đọc thêm <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center mb-16">
+<div class="flex gap-2">
+<button class="flex items-center justify-center w-10 h-10 rounded-lg border border-[#e5e7eb] dark:border-[#2a3441] text-[#111418] dark:text-white hover:bg-[#f0f2f4] dark:hover:bg-[#2a3441] transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-sm">arrow_back_ios</span>
+</button>
+<button class="flex items-center justify-center w-10 h-10 rounded-lg bg-primary text-white font-bold">1</button>
+<button class="flex items-center justify-center w-10 h-10 rounded-lg border border-[#e5e7eb] dark:border-[#2a3441] text-[#111418] dark:text-white hover:bg-[#f0f2f4] dark:hover:bg-[#2a3441] transition-colors">2</button>
+<button class="flex items-center justify-center w-10 h-10 rounded-lg border border-[#e5e7eb] dark:border-[#2a3441] text-[#111418] dark:text-white hover:bg-[#f0f2f4] dark:hover:bg-[#2a3441] transition-colors">3</button>
+<div class="flex items-end justify-center w-10 h-10 pb-2 text-[#617589]">...</div>
+<button class="flex items-center justify-center w-10 h-10 rounded-lg border border-[#e5e7eb] dark:border-[#2a3441] text-[#111418] dark:text-white hover:bg-[#f0f2f4] dark:hover:bg-[#2a3441] transition-colors">
+<span class="material-symbols-outlined text-sm">arrow_forward_ios</span>
+</button>
+</div>
+</div>
+<!-- Newsletter Section -->
+<div class="rounded-2xl bg-[#f0f2f4] dark:bg-[#1a2634] p-8 md:p-12 mb-16 text-center">
+<div class="max-w-2xl mx-auto flex flex-col gap-4">
+<div class="flex justify-center mb-2 text-primary">
+<span class="material-symbols-outlined text-5xl">mark_email_unread</span>
+</div>
+<h2 class="text-2xl md:text-3xl font-bold text-[#111418] dark:text-white">Đăng ký nhận tin du lịch mới nhất</h2>
+<p class="text-[#3c4a57] dark:text-gray-300 text-base">Nhận thông báo về các bài viết mới, khuyến mãi tour và mẹo du lịch độc quyền gửi thẳng vào hộp thư của bạn.</p>
+<div class="flex flex-col sm:flex-row gap-3 mt-4 max-w-lg mx-auto w-full">
+<input class="flex-1 rounded-lg border border-[#dbe0e6] dark:border-[#404b5a] px-4 py-3 text-base outline-none focus:border-primary dark:bg-[#2a3441] dark:text-white" placeholder="Nhập địa chỉ email của bạn" type="email"/>
+<button class="bg-primary hover:bg-primary/90 text-white font-bold rounded-lg px-6 py-3 transition-colors whitespace-nowrap">Đăng ký ngay</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-white dark:bg-[#1a2634] border-t border-[#f0f2f4] dark:border-[#2a3441] py-10 px-4 md:px-10 lg:px-40">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between gap-8">
+<div class="flex flex-col gap-4 max-w-xs">
+<div class="flex items-center gap-2 text-[#111418] dark:text-white">
+<div class="size-6 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">public</span>
+</div>
+<span class="text-lg font-bold">Travel Blog</span>
+</div>
+<p class="text-sm text-[#617589] dark:text-gray-400">
+                    Khám phá thế giới cùng chúng tôi. Chia sẻ những câu chuyện, kinh nghiệm và niềm đam mê du lịch bất tận.
+                </p>
+<div class="flex gap-4 mt-2">
+<a class="text-[#617589] hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">thumb_up</span></a>
+<a class="text-[#617589] hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-[#617589] hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">flight</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8 text-sm">
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111418] dark:text-white">Khám phá</h4>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Điểm đến</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Tours</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Blog</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Thư viện ảnh</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111418] dark:text-white">Công ty</h4>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Về chúng tôi</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Tuyển dụng</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Đối tác</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Liên hệ</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111418] dark:text-white">Hỗ trợ</h4>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Trung tâm trợ giúp</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Điều khoản</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Chính sách bảo mật</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary" href="#">Bản đồ trang</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-10 pt-6 border-t border-[#f0f2f4] dark:border-[#2a3441] flex flex-col md:flex-row justify-between items-center text-xs text-[#617589] dark:text-gray-500">
+<p>© 2024 Travel Blog. All rights reserved.</p>
+<div class="flex gap-4 mt-2 md:mt-0">
+<a class="hover:text-[#111418] dark:hover:text-white" href="#">Quyền riêng tư</a>
+<a class="hover:text-[#111418] dark:hover:text-white" href="#">Điều khoản</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TravelViet - Chi tiết Tour Vịnh Hạ Long</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+            extend: {
+                colors: {
+                "primary": "#137fec",
+                "background-light": "#f6f7f8",
+                "background-dark": "#101922",
+                },
+                fontFamily: {
+                "display": ["Plus Jakarta Sans", "sans-serif"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c1c1c1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-white overflow-x-hidden antialiased">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f2f4] dark:border-[#2a3441] bg-white dark:bg-[#111418] px-4 md:px-10 py-3 shadow-sm">
+<div class="flex items-center gap-4 md:gap-8">
+<div class="flex items-center gap-4 text-[#111418] dark:text-white cursor-pointer">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined !text-[32px]">travel_explore</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">TravelViet</h2>
+</div>
+<div class="hidden md:flex items-center gap-9">
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Điểm đến</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Tours</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Ưu đãi</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Về chúng tôi</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8">
+<div class="hidden lg:flex items-center gap-2">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f2f4] dark:bg-[#2a3441] text-[#111418] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="truncate">Đăng ký</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-blue-600 transition-colors">
+<span class="truncate">Đăng nhập</span>
+</button>
+</div>
+<button class="lg:hidden p-2 text-[#111418] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 px-4 py-2">
+<a class="text-[#617589] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary" href="#">Trang chủ</a>
+<span class="text-[#617589] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<a class="text-[#617589] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary" href="#">Tour Miền Bắc</a>
+<span class="text-[#617589] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-[#111418] dark:text-white text-sm font-medium leading-normal">Vịnh Hạ Long</span>
+</div>
+<!-- Page Heading & Rating -->
+<div class="flex flex-col gap-2 px-4 pt-2 pb-4">
+<h1 class="text-[#111418] dark:text-white text-3xl md:text-4xl font-black leading-tight tracking-[-0.033em]">
+                        Du thuyền 5 Sao Vịnh Hạ Long - 3 Ngày 2 Đêm
+                    </h1>
+<div class="flex flex-wrap items-center gap-4 text-sm text-[#617589] dark:text-gray-400">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-[18px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-[#111418] dark:text-white">4.8</span>
+<span>(120 đánh giá)</span>
+</div>
+<div class="size-1 rounded-full bg-gray-300"></div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span>Hạ Long, Quảng Ninh</span>
+</div>
+</div>
+</div>
+<!-- Image Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-3 px-4 mb-8 h-[300px] md:h-[480px]">
+<div class="md:col-span-2 md:row-span-2 relative group cursor-pointer overflow-hidden rounded-xl">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Panoramic view of Ha Long Bay with limestone islands and emerald water" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCyNU5fPH0s-eVmQjWXyDP9FiBKCzzOJoiLP-4x5tEfWExDe0eYRtnkUIpdYnxlYU9UxP8WHDSc45U9fgwVQ3ZUFJbhHYqWFudEm5ytNMAoKb5iEscuEq1p59BSFxAEd_ZZ-NqULhplvnu8BLoxoB1G_LDMTU_YyR4DO-vWte746hh3IynIIIEGROEqmSF22sPmrn3KN7RpfO0rKqk3TAONF0rsrIVqwnDMvjwLo5JlpXMnwMhpYtdF5pDY5OuOtKVqoDNR4WDxrgR_");'></div>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors"></div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-xl hidden md:block">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Luxury cruise ship deck with chairs" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAui34WcN9_gB4DDL_dektxooRC1gWkcn0hntrQGqmevUdFGa9RoNu6giSbLRV0TDZAAJvChIRt0qupg6pCEb4jooIAQYg8q8hTPoNsiwYVnHgmZ-O6vpa8h93UCqDrqriVbPez-ow2wH614kjj4aXZZs8qa_XmauIvMGNWfHIoHfjpa25FXZKb5Kxcvh8rFuQrr6JcWMYwekAjSdus_WP5KIGdLWX1CkX96q9DMMsxCYT2QRDgrAH1mqZPCx0bp8oWHaJsMuUDAQje");'></div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-xl hidden md:block">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Kayaking activity in Ha Long Bay" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7FU6AOogmBn9swrNKX_am6rmmk_aqMt86n_YXG_RJTaKk8A2wMjtfoDJtGF-uAIcvSdNPKGzAGHE_y83TXb48QC_12kGXSytMFvYUYG0_mX90CqYgrMcBL9YVzXvO-DVTlesEnxkg9u1Z_y9HKAL_Kgwrg95PWqMgU2IQXlcf_hbD7ZOGShMM2117bh0EISrFLm4P0qlguWj3rB8mwgCu37XRUynZ8YFCZ6uZo_hyyJiRmOgi0grbdDVLauxcVS2oTJS93S-A1-bO");'></div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-xl hidden md:block">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Delicious seafood dinner on cruise" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBd3BcpHuPXtwsNwN4I2i_sN-K2XsTw4C68_4V6nSejxrDApbl4TEjXR1S2jMmWiBvKLtvAiSO6I-UxB92CmVq7UnOOHi48nh2VwuYAjN9H0GuJHG8_BbD0W8mY-0q8uFaKFb2vB_q0Q7fTZ9WU91l6Z_O1sJZQ3alv3Goz7Y09SBTE4aCAyQt9eDjXfpRdzNe-JkYQs5Th_V54yVcr5mLZo__3oCw3uOVFwcLpEXtL7QzjqQ0FyhDNcdgbzh6vEeXtQAVXFockM-f_");'></div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-xl hidden md:block">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Cave exploration inside Ha Long Bay" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDRThGjLByKA-1d7OP3J8bXrldPKoGJnycm54Fw4I_HfT_zW315PhDRsi-bZlF7Sc5xVKgFvRXe1dJNvmlRKWbePZVt2Mmf-Dro09o3DBeVFEvz_9MT3xmQte9ctH17jhCdeilZydVouIvOu0Xhsl5WfY7QV3x5y-PUiZFWaT17Hku7OncKFGO6m8C1_2rTgKxOOPGmUWF-54u2L98oFP9IgEJ1QHn45TlLrDHdhGSB4MeI9JuXIl4yu6dlzzJ2grGdwruWGm9XYED");'></div>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+<span class="text-white font-bold text-lg flex items-center gap-2">
+<span class="material-symbols-outlined">grid_view</span>
+                                Xem tất cả ảnh
+                            </span>
+</div>
+</div>
+</div>
+<!-- Main Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 px-4">
+<!-- Left Column: Content -->
+<div class="lg:col-span-2 flex flex-col gap-10">
+<!-- Quick Info Bar -->
+<div class="flex flex-wrap gap-6 p-5 bg-white dark:bg-[#1a222c] rounded-xl border border-[#f0f2f4] dark:border-[#2a3441] shadow-sm">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<p class="text-xs text-[#617589] dark:text-gray-400 font-medium">Thời gian</p>
+<p class="text-sm font-bold text-[#111418] dark:text-white">3 Ngày 2 Đêm</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">group</span>
+</div>
+<div>
+<p class="text-xs text-[#617589] dark:text-gray-400 font-medium">Nhóm khách</p>
+<p class="text-sm font-bold text-[#111418] dark:text-white">Tối đa 20 người</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">translate</span>
+</div>
+<div>
+<p class="text-xs text-[#617589] dark:text-gray-400 font-medium">Ngôn ngữ</p>
+<p class="text-sm font-bold text-[#111418] dark:text-white">Việt, Anh</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">directions_bus</span>
+</div>
+<div>
+<p class="text-xs text-[#617589] dark:text-gray-400 font-medium">Di chuyển</p>
+<p class="text-sm font-bold text-[#111418] dark:text-white">Xe Limousine</p>
+</div>
+</div>
+</div>
+<!-- Description -->
+<div class="flex flex-col gap-4">
+<h3 class="text-xl font-bold text-[#111418] dark:text-white">Tổng quan</h3>
+<p class="text-[#617589] dark:text-gray-300 leading-relaxed">
+                                Khám phá vẻ đẹp kỳ vĩ của Di sản Thiên nhiên Thế giới Vịnh Hạ Long trên du thuyền 5 sao đẳng cấp. Hành trình 3 ngày 2 đêm sẽ đưa bạn đi qua hàng nghìn hòn đảo đá vôi hùng vĩ, khám phá hang động Sửng Sốt huyền bí, chèo kayak trên làn nước trong xanh tại Hang Luồn và thưởng thức những bữa tiệc hải sản tươi ngon. Đây là cơ hội tuyệt vời để thư giãn và tận hưởng dịch vụ sang trọng giữa lòng thiên nhiên.
+                            </p>
+</div>
+<!-- Itinerary -->
+<div class="flex flex-col gap-6">
+<h3 class="text-xl font-bold text-[#111418] dark:text-white">Lịch trình chi tiết</h3>
+<div class="relative pl-4 border-l-2 border-[#e5e7eb] dark:border-[#2a3441] ml-3 space-y-8">
+<!-- Day 1 -->
+<div class="relative pl-6">
+<div class="absolute -left-[25px] top-0 size-6 rounded-full bg-primary border-4 border-white dark:border-[#101922]"></div>
+<h4 class="text-lg font-bold text-[#111418] dark:text-white mb-2">Ngày 1: Hà Nội - Vịnh Hạ Long - Hang Sửng Sốt</h4>
+<ul class="space-y-3 text-[#617589] dark:text-gray-300 list-disc pl-4 marker:text-primary">
+<li><span class="font-bold text-[#111418] dark:text-white">08:00:</span> Xe đón quý khách tại khu vực Phố Cổ Hà Nội, khởi hành đi Hạ Long.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">12:00:</span> Đến cảng Tuần Châu, làm thủ tục check-in lên du thuyền. Thưởng thức đồ uống chào mừng.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">13:00:</span> Dùng bữa trưa buffet trong khi du thuyền di chuyển qua các hòn đảo nổi tiếng.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">15:00:</span> Khám phá Hang Sửng Sốt - hang động đẹp và lớn nhất Vịnh Hạ Long.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">19:00:</span> Ăn tối và tham gia hoạt động câu mực đêm hoặc hát karaoke.</li>
+</ul>
+</div>
+<!-- Day 2 -->
+<div class="relative pl-6">
+<div class="absolute -left-[25px] top-0 size-6 rounded-full bg-white dark:bg-[#1a222c] border-4 border-primary dark:border-primary"></div>
+<h4 class="text-lg font-bold text-[#111418] dark:text-white mb-2">Ngày 2: Đảo Titop - Chèo Kayak - Làng Chài</h4>
+<ul class="space-y-3 text-[#617589] dark:text-gray-300 list-disc pl-4 marker:text-primary">
+<li><span class="font-bold text-[#111418] dark:text-white">06:00:</span> Tập Thái Cực Quyền trên boong tàu và ngắm bình minh.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">08:30:</span> Chuyển sang tàu ngày để đi sâu vào vịnh, thăm Làng Chài Cửa Vạn.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">10:30:</span> Trải nghiệm chèo thuyền Kayak hoặc đi đò nan.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">15:00:</span> Leo núi tại Đảo Titop để ngắm toàn cảnh vịnh từ trên cao hoặc tắm biển.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">17:30:</span> Tiệc trà chiều (Sunset Party) trên boong tàu.</li>
+</ul>
+</div>
+<!-- Day 3 -->
+<div class="relative pl-6">
+<div class="absolute -left-[25px] top-0 size-6 rounded-full bg-white dark:bg-[#1a222c] border-4 border-primary dark:border-primary"></div>
+<h4 class="text-lg font-bold text-[#111418] dark:text-white mb-2">Ngày 3: Vịnh Hạ Long - Hà Nội</h4>
+<ul class="space-y-3 text-[#617589] dark:text-gray-300 list-disc pl-4 marker:text-primary">
+<li><span class="font-bold text-[#111418] dark:text-white">07:00:</span> Ăn sáng nhẹ. Thăm quan Hang Luồn.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">09:30:</span> Làm thủ tục trả phòng, thanh toán các chi phí phát sinh.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">11:00:</span> Bữa trưa sớm tại nhà hàng trên tàu.</li>
+<li><span class="font-bold text-[#111418] dark:text-white">12:30:</span> Xe đón quý khách trở về Hà Nội. Kết thúc hành trình.</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Inclusions / Exclusions -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<h3 class="text-lg font-bold text-[#111418] dark:text-white mb-4">Dịch vụ bao gồm</h3>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-green-600 text-[20px]">check_circle</span>
+<span>Xe Limousine đưa đón khứ hồi Hà Nội - Hạ Long</span>
+</li>
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-green-600 text-[20px]">check_circle</span>
+<span>Phòng nghỉ hạng sang view biển (2 người/phòng)</span>
+</li>
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-green-600 text-[20px]">check_circle</span>
+<span>Các bữa ăn theo chương trình (3 trưa, 2 tối, 2 sáng)</span>
+</li>
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-green-600 text-[20px]">check_circle</span>
+<span>Vé tham quan, phí ngủ đêm, bảo hiểm du lịch</span>
+</li>
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-green-600 text-[20px]">check_circle</span>
+<span>Hướng dẫn viên tiếng Việt/Anh nhiệt tình</span>
+</li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#111418] dark:text-white mb-4">Không bao gồm</h3>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-red-500 text-[20px]">cancel</span>
+<span>Đồ uống trong các bữa ăn</span>
+</li>
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-red-500 text-[20px]">cancel</span>
+<span>Tiền típ cho hướng dẫn viên và lái xe</span>
+</li>
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-red-500 text-[20px]">cancel</span>
+<span>Chi phí cá nhân khác (giặt ủi, điện thoại...)</span>
+</li>
+<li class="flex items-start gap-3 text-[#617589] dark:text-gray-300">
+<span class="material-symbols-outlined text-red-500 text-[20px]">cancel</span>
+<span>Thuế VAT (nếu lấy hóa đơn)</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Reviews Section -->
+<div class="flex flex-col gap-6">
+<h3 class="text-xl font-bold text-[#111418] dark:text-white">Đánh giá từ khách hàng</h3>
+<!-- Rating Summary Component (Adapted) -->
+<div class="bg-gray-50 dark:bg-[#1a222c] rounded-xl p-6 flex flex-wrap gap-8 items-center border border-[#f0f2f4] dark:border-[#2a3441]">
+<div class="flex flex-col items-center gap-1 min-w-[120px]">
+<p class="text-[#111418] dark:text-white text-5xl font-black leading-tight tracking-[-0.033em]">4.8</p>
+<div class="flex gap-0.5 text-yellow-500">
+<span class="material-symbols-outlined filled text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined filled text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined filled text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined filled text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]">star_half</span>
+</div>
+<p class="text-[#617589] dark:text-gray-400 text-sm mt-1">120 đánh giá</p>
+</div>
+<div class="flex-1 min-w-[200px] flex flex-col gap-2">
+<div class="flex items-center gap-3 text-sm">
+<span class="font-medium w-3 text-[#111418] dark:text-white">5</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#dbe0e6] dark:bg-gray-700"><div class="rounded-full bg-yellow-500" style="width: 80%;"></div></div>
+<span class="text-[#617589] dark:text-gray-400 w-8 text-right">80%</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="font-medium w-3 text-[#111418] dark:text-white">4</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#dbe0e6] dark:bg-gray-700"><div class="rounded-full bg-yellow-500" style="width: 12%;"></div></div>
+<span class="text-[#617589] dark:text-gray-400 w-8 text-right">12%</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="font-medium w-3 text-[#111418] dark:text-white">3</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#dbe0e6] dark:bg-gray-700"><div class="rounded-full bg-yellow-500" style="width: 5%;"></div></div>
+<span class="text-[#617589] dark:text-gray-400 w-8 text-right">5%</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="font-medium w-3 text-[#111418] dark:text-white">2</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#dbe0e6] dark:bg-gray-700"><div class="rounded-full bg-yellow-500" style="width: 2%;"></div></div>
+<span class="text-[#617589] dark:text-gray-400 w-8 text-right">2%</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="font-medium w-3 text-[#111418] dark:text-white">1</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-[#dbe0e6] dark:bg-gray-700"><div class="rounded-full bg-yellow-500" style="width: 1%;"></div></div>
+<span class="text-[#617589] dark:text-gray-400 w-8 text-right">1%</span>
+</div>
+</div>
+</div>
+<!-- Comment List -->
+<div class="flex flex-col gap-6 mt-4">
+<!-- Review 1 -->
+<div class="flex gap-4 border-b border-[#f0f2f4] dark:border-[#2a3441] pb-6">
+<div class="size-10 rounded-full bg-gray-200 bg-center bg-cover" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBIDZ2thGMOyAuTHUes1EuwtVyXaug5OdybBxI2IkSbn6BAf54zb9J4svhXfAVrCagiCBIrvB86wwTtC1zA-QuTmUyWIWtTMvaHoSAJpWO4X3-Wwu9gDAFEs42O7rbw8C4DTzgl3KY2ykmxNRncJTXUjE-dhQwgPpvbQ63f9iQ0cC_Vm_bNG4_c6HGgb5xcAX40IK-ekjwQEBhpxP82F3kWHiSeuREjb70eewLY8ChJ97a4rLxvFCO-Kf9UFy9KEYksNnS8sVTBWqiE");'></div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h5 class="font-bold text-[#111418] dark:text-white">Nguyễn Văn An</h5>
+<p class="text-xs text-[#617589] dark:text-gray-400">Tháng 10, 2023</p>
+</div>
+<div class="flex text-yellow-500">
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="mt-2 text-[#111418] dark:text-gray-200 text-sm leading-relaxed">
+                                            Chuyến đi tuyệt vời! Du thuyền rất sạch sẽ, nhân viên thân thiện. Đồ ăn ngon, đặc biệt là bữa tối BBQ. Cảnh Vịnh Hạ Long thì không có gì để chê, quá đẹp. Hướng dẫn viên Tuấn rất nhiệt tình và vui tính.
+                                        </p>
+<div class="flex gap-2 mt-3">
+<div class="w-20 h-20 rounded-lg bg-gray-200 bg-cover bg-center cursor-pointer" data-alt="User review photo of food" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkgQ3_-jW564OzClDX9MTlHhyC_4QJLcPI-sktqBuHEqQUTeWBcpBTaB60GgfsLwAb2g2xbwSEkEiJzf_hedqw9SGHTxDuJm4bgnZr33XM53kpLILWXZ8THxC9CnJ7-9Bn9pza6V99odX4Sn4VYaFRTBotcqVLA90ZnyO81Zecz_wEoY9fzqggz9-JUXcipGbqXKBB0ldLQ4OPv4VgLHcdFhPC4XJ13MiJG09RkE1Rr2TRSlnUK76Hxa3AA6IPghOv0XEhczxfk27g");'></div>
+<div class="w-20 h-20 rounded-lg bg-gray-200 bg-cover bg-center cursor-pointer" data-alt="User review photo of landscape" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC71nlEIFjKZxYjmHvpGvRyf_bkogh1EBwULcGf-0V57LMCw3N0ybbfdjAqXRc0_PNPasRW7VVZDSX1_gjNsKUS-s7_ecVWicIRyOUXQU9CaLLBZi9V2w2-x-VDQjP2ouD3Ur3xOGacM0Fk2AzcEpNzOMn1upEF-Js7QrYocIaNoRPEmcYRVtP-F0xNxpxt5baPpbdkPBZmIaz9aiiDQITUfzuE6xRU64KVeZKsjZkYEe5HgyDkZVnP0dxiBPEUx0rAk5RUH_CaxZRX");'></div>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="flex gap-4 border-b border-[#f0f2f4] dark:border-[#2a3441] pb-6">
+<div class="size-10 rounded-full bg-gray-200 bg-center bg-cover" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAz6rsW60EMCbRiRQ9CMqd87vPvg0yheKudHjvST4ywXRytEWe2Cfb-6049CwoUTj44BcCXndmTAJfrBQoGISTlrgUKVYHsrmqmbiC0X2KnbEfHnzOl2oWxkh8HugL08O6OVz-f9p9A5iiczoTY76uE1h6qQ2OGdxBejZ8PqEe7Yw-6MSQ95VlkRlhNJrtGhCDQGkWaRFvtT3eXY_HKkmjerSz6DXDyHfAj9tkmOIhOA3fjZUjTLjLAlr_uLqg5KhiOV-xDj6Th8IeH");'></div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h5 class="font-bold text-[#111418] dark:text-white">Sarah Jenkins</h5>
+<p class="text-xs text-[#617589] dark:text-gray-400">Tháng 9, 2023</p>
+</div>
+<div class="flex text-yellow-500">
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] filled" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star_border</span>
+</div>
+</div>
+<p class="mt-2 text-[#111418] dark:text-gray-200 text-sm leading-relaxed">
+                                            Amazing experience. The cabin was luxurious with a private balcony. Kayaking was fun but a bit crowded. Overall highly recommended for anyone visiting Vietnam.
+                                        </p>
+</div>
+</div>
+<button class="self-start text-primary font-bold text-sm hover:underline">Xem thêm 118 đánh giá</button>
+</div>
+</div>
+</div>
+<!-- Right Column: Sticky Booking Widget -->
+<div class="lg:col-span-1">
+<div class="sticky top-24 flex flex-col gap-4 bg-white dark:bg-[#1a222c] rounded-xl border border-[#f0f2f4] dark:border-[#2a3441] p-6 shadow-[0_8px_30px_rgb(0,0,0,0.06)] dark:shadow-none">
+<div class="flex justify-between items-end border-b border-[#f0f2f4] dark:border-[#2a3441] pb-4">
+<div class="flex flex-col">
+<span class="text-[#617589] dark:text-gray-400 text-sm text-decoration-line-through">6.500.000 đ</span>
+<span class="text-2xl font-black text-primary">5.500.000 đ</span>
+</div>
+<span class="bg-red-50 text-red-600 text-xs font-bold px-2 py-1 rounded">-15%</span>
+</div>
+<form class="flex flex-col gap-4 mt-2">
+<div class="flex flex-col gap-1">
+<label class="text-xs font-bold text-[#111418] dark:text-white uppercase tracking-wider">Ngày khởi hành</label>
+<div class="relative">
+<input class="w-full bg-[#f6f7f8] dark:bg-[#101922] border-none rounded-lg h-12 px-4 text-[#111418] dark:text-white focus:ring-2 focus:ring-primary outline-none" placeholder="Chọn ngày" type="date"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-bold text-[#111418] dark:text-white uppercase tracking-wider">Số lượng khách</label>
+<div class="flex items-center justify-between bg-[#f6f7f8] dark:bg-[#101922] rounded-lg h-12 px-4">
+<button class="size-8 rounded hover:bg-gray-200 dark:hover:bg-gray-700 flex items-center justify-center text-[#111418] dark:text-white" type="button">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="font-bold text-[#111418] dark:text-white">2 Người lớn</span>
+<button class="size-8 rounded hover:bg-gray-200 dark:hover:bg-gray-700 flex items-center justify-center text-[#111418] dark:text-white" type="button">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+<div class="flex justify-between items-center py-2">
+<span class="text-[#111418] dark:text-white font-medium">Tổng cộng</span>
+<span class="text-xl font-bold text-[#111418] dark:text-white">11.000.000 đ</span>
+</div>
+<button class="w-full h-12 bg-primary hover:bg-blue-600 text-white font-bold rounded-lg text-lg shadow-lg shadow-blue-500/30 transition-all transform active:scale-95 flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined">bolt</span>    
+                                    Đặt Tour Ngay
+                                </button>
+<button class="w-full h-10 bg-transparent border border-gray-300 dark:border-gray-600 text-[#111418] dark:text-white font-bold rounded-lg text-sm hover:bg-gray-50 dark:hover:bg-[#2a3441] transition-colors" type="button">
+                                    Liên hệ tư vấn
+                                </button>
+</form>
+<div class="flex items-center gap-2 justify-center mt-2 text-[#617589] dark:text-gray-400 text-xs">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>Thanh toán an toàn &amp; bảo mật</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Simple -->
+<div class="mt-20 border-t border-[#f0f2f4] dark:border-[#2a3441] py-10 px-4 text-center">
+<p class="text-[#617589] dark:text-gray-400 text-sm">© 2023 TravelViet. All rights reserved.</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

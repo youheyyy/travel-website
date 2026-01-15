@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Danh sách Tour - TravelApp</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display antialiased text-[#111418] dark:text-white">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-white dark:bg-[#1a2632] border-b border-[#f0f2f4] dark:border-[#2a3642]">
+<div class="px-4 lg:px-40 flex justify-center py-0">
+<div class="flex w-full max-w-[1440px] items-center justify-between px-4 lg:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">travel_explore</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">TravelApp</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-9">
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Trang chủ</a>
+<a class="text-primary text-sm font-bold" href="#">Tour trong nước</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Tour quốc tế</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Khuyến mãi</a>
+<a class="text-[#111418] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Liên hệ</a>
+</nav>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-6 items-center">
+<div class="flex items-center bg-[#f0f2f4] dark:bg-[#2a3642] rounded-lg px-3 py-2 w-64">
+<span class="material-symbols-outlined text-[#617589] dark:text-gray-400 text-[20px]">search</span>
+<input class="bg-transparent border-none text-sm ml-2 w-full focus:ring-0 p-0 text-[#111418] dark:text-white placeholder:text-[#617589]" placeholder="Tìm kiếm tour..."/>
+</div>
+<div class="flex gap-2">
+<button class="h-10 px-4 bg-primary hover:bg-blue-600 text-white text-sm font-bold rounded-lg transition-colors">
+                            Đăng nhập
+                        </button>
+</div>
+</div>
+<div class="lg:hidden">
+<span class="material-symbols-outlined text-[#111418] dark:text-white cursor-pointer">menu</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section (Condensed for inner page) -->
+<div class="relative bg-white dark:bg-[#1a2632]">
+<div class="w-full h-[300px] bg-cover bg-center relative flex items-center justify-center" data-alt="Panoramic view of a tropical beach with turquoise water and mountains" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDHrBy_fb0ZUjSVtd7DSN5vH2MORhFaHIq5ylYfViNsaH5CAiRClnfcXahBuYeQGISlA7VUwdL0SwGpg6VRDNQz5YdWQvdrMqGktOsCZemGvjwuwyYNYASGMj_YwS6S_UNkOUnC7P01dzEtB-qo9KdBaLWZSbAfBDFguj21LVjW3j4bCqO0yulDdkTRglmn8D9FN30EnsxkWIdQiNiXrUq1vks7cvt0v45D771F2kJ-rdbn2RrODqYPxYvNjmPCOtH2y7Zz1Tcv9gam");'>
+<div class="text-center z-10 px-4">
+<h1 class="text-white text-3xl md:text-5xl font-black mb-4 tracking-tight">Khám phá Việt Nam tươi đẹp</h1>
+<p class="text-white/90 text-lg md:text-xl font-medium">Hơn 500+ tour du lịch đang chờ đón bạn</p>
+</div>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-grow bg-background-light dark:bg-background-dark py-8 px-4 lg:px-40">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Sidebar Filters -->
+<aside class="lg:col-span-3 space-y-6">
+<div class="bg-white dark:bg-[#1a2632] p-5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold text-[#111418] dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">filter_alt</span>
+                            Bộ lọc tìm kiếm
+                        </h3>
+<button class="text-xs text-[#617589] hover:text-primary underline">Xóa lọc</button>
+</div>
+<!-- Destination Filter -->
+<div class="mb-6">
+<label class="block text-sm font-bold text-[#111418] dark:text-white mb-2">Điểm đến</label>
+<div class="relative">
+<select class="w-full bg-[#f0f2f4] dark:bg-[#2a3642] border-none rounded-lg py-3 pl-4 pr-10 text-sm font-medium text-[#111418] dark:text-white focus:ring-2 focus:ring-primary">
+<option>Tất cả địa điểm</option>
+<option>Đà Nẵng</option>
+<option>Hà Nội</option>
+<option>Hồ Chí Minh</option>
+<option>Phú Quốc</option>
+<option>Nha Trang</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-[#617589]">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Price Filter -->
+<div class="mb-6">
+<label class="block text-sm font-bold text-[#111418] dark:text-white mb-3">Ngân sách (VNĐ)</label>
+<input class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-primary" max="20000000" min="0" type="range"/>
+<div class="flex justify-between text-xs text-[#617589] mt-2 font-medium">
+<span>0đ</span>
+<span>20.000.000đ+</span>
+</div>
+</div>
+<!-- Tour Type Filter -->
+<div class="mb-6">
+<label class="block text-sm font-bold text-[#111418] dark:text-white mb-3">Loại hình Tour</label>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-gray-300 text-primary focus:ring-primary size-5 bg-[#f0f2f4] dark:bg-[#2a3642] dark:border-gray-600" type="checkbox"/>
+<span class="text-sm text-[#111418] dark:text-gray-300 group-hover:text-primary transition-colors">Du lịch nghỉ dưỡng</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="rounded border-gray-300 text-primary focus:ring-primary size-5 bg-[#f0f2f4] dark:bg-[#2a3642] dark:border-gray-600" type="checkbox"/>
+<span class="text-sm text-[#111418] dark:text-gray-300 group-hover:text-primary transition-colors">Khám phá văn hóa</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-gray-300 text-primary focus:ring-primary size-5 bg-[#f0f2f4] dark:bg-[#2a3642] dark:border-gray-600" type="checkbox"/>
+<span class="text-sm text-[#111418] dark:text-gray-300 group-hover:text-primary transition-colors">Tour mạo hiểm</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-gray-300 text-primary focus:ring-primary size-5 bg-[#f0f2f4] dark:bg-[#2a3642] dark:border-gray-600" type="checkbox"/>
+<span class="text-sm text-[#111418] dark:text-gray-300 group-hover:text-primary transition-colors">Team Building</span>
+</label>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-blue-600 text-white font-bold py-3 rounded-lg transition-all shadow-md hover:shadow-lg">
+                        Áp dụng bộ lọc
+                    </button>
+</div>
+<!-- Promo Banner in Sidebar -->
+<div class="bg-gradient-to-br from-primary to-blue-400 rounded-xl p-6 text-white text-center shadow-lg relative overflow-hidden">
+<div class="absolute top-0 right-0 opacity-10 transform translate-x-1/4 -translate-y-1/4">
+<span class="material-symbols-outlined text-9xl">flight_takeoff</span>
+</div>
+<h4 class="text-xl font-bold mb-2 relative z-10">Ưu đãi mùa hè</h4>
+<p class="text-sm opacity-90 mb-4 relative z-10">Giảm giá lên đến 30% cho các tour biển đảo.</p>
+<button class="bg-white text-primary text-sm font-bold px-4 py-2 rounded-lg hover:bg-gray-50 transition-colors w-full relative z-10">Xem ngay</button>
+</div>
+</aside>
+<!-- Tour List Content -->
+<div class="lg:col-span-9 flex flex-col gap-6">
+<!-- Sort and Results Header -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-2">
+<h2 class="text-2xl font-bold text-[#111418] dark:text-white">Danh sách Tour nổi bật <span class="text-base font-normal text-[#617589] ml-2">(124 kết quả)</span></h2>
+<div class="flex items-center gap-3">
+<span class="text-sm text-[#617589] whitespace-nowrap">Sắp xếp theo:</span>
+<select class="bg-white dark:bg-[#1a2632] border border-[#dbe0e6] dark:border-gray-700 rounded-lg text-sm font-medium py-2 pl-3 pr-8 focus:ring-primary focus:border-primary">
+<option>Phổ biến nhất</option>
+<option>Giá thấp đến cao</option>
+<option>Giá cao đến thấp</option>
+<option>Đánh giá cao nhất</option>
+</select>
+</div>
+</div>
+<!-- Tour Card 1 -->
+<div class="@container">
+<div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-stretch shadow-sm hover:shadow-md transition-shadow bg-white dark:bg-[#1a2632] overflow-hidden border border-gray-100 dark:border-gray-800">
+<div class="w-full @xl:w-[320px] bg-center bg-no-repeat bg-cover min-h-[240px] relative" data-alt="Golden Bridge held by giant stone hands in Ba Na Hills, Da Nang" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIA0G3q3bx57GXMVPAOtBH53aK6ctE8YBtLRu4mCuFDfQUdyyBvtkTX4VPszsXAdCM-gb4asU6ahnZwbY7-_t774qgmnDeYxtI_gZj3sr3eKW-LRacMV-um1QCHLz_55W5jzin5S4D1fxE28TXzHSTFNqCqvWz-XoljYM8dS4wd2A3Dfvtyky1mtXpGfvycH4atms8v4B5gMpvFUSH86yZjU_llXM2wWE7a__WYA2uWJ5fxf1IvBYyy_qZ8oF2MYbjIPP_bZhy02U5");'>
+<div class="absolute top-3 left-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">-15%</div>
+<div class="absolute top-3 right-3 bg-black/40 hover:bg-red-500/80 p-2 rounded-full cursor-pointer transition-colors backdrop-blur-sm text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div class="flex w-full grow flex-col justify-between p-5 @xl:p-6">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#617589] dark:text-gray-400 text-sm font-semibold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Đà Nẵng
+                                    </p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 text-[18px] fill-current">star</span>
+<span class="text-sm font-bold dark:text-white">4.8</span>
+<span class="text-xs text-[#617589]">(240)</span>
+</div>
+</div>
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight mb-3 group-hover:text-primary transition-colors cursor-pointer">
+                                    Tour Đà Nẵng - Hội An - Bà Nà Hills - Cầu Vàng
+                                </h3>
+<div class="flex flex-wrap gap-4 mb-4">
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 4N3Đ
+                                    </div>
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">flight</span> Máy bay
+                                    </div>
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">group</span> Nhóm 10+
+                                    </div>
+</div>
+</div>
+<div class="flex items-end justify-between border-t border-[#f0f2f4] dark:border-gray-700 pt-4 mt-2">
+<div class="flex flex-col">
+<span class="text-sm text-[#617589] line-through">7.500.000₫</span>
+<span class="text-primary text-xl font-bold">5.990.000₫</span>
+<span class="text-xs text-[#617589]">/ khách</span>
+</div>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-blue-600 text-white text-sm font-bold transition-all shadow-sm hover:shadow-md">
+                                    Xem chi tiết
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Tour Card 2 -->
+<div class="@container">
+<div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-stretch shadow-sm hover:shadow-md transition-shadow bg-white dark:bg-[#1a2632] overflow-hidden border border-gray-100 dark:border-gray-800">
+<div class="w-full @xl:w-[320px] bg-center bg-no-repeat bg-cover min-h-[240px] relative" data-alt="Limestone karsts and emerald waters of Ha Long Bay with a cruise ship" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBr5akSwNDe2fGukSkKv0jJcP7iMZSmp9J7qt4SQV2lEglAIfNFZHH4Z1GVhJV6B0Yr4TryuClV1IKBesUelU-S32uP6PThPeYayEMaoEEZoC5G2xDCQlmQ_nPZwLoo3vTJpIz7EXPu9n-K7n91kFsCdpJzgeopIL2eOV19t2l3AkGyHcSuPsgwT0nZBDCQGbvVIqxJ-GG6Hwoc3RO-9Rc2kgskCke_oANq4VlT_CpHKWFzc5k_Pt0D3ouYavUT31ki1qy85lQizNbp");'>
+<div class="absolute top-3 right-3 bg-black/40 hover:bg-red-500/80 p-2 rounded-full cursor-pointer transition-colors backdrop-blur-sm text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div class="flex w-full grow flex-col justify-between p-5 @xl:p-6">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#617589] dark:text-gray-400 text-sm font-semibold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Quảng Ninh
+                                    </p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 text-[18px] fill-current">star</span>
+<span class="text-sm font-bold dark:text-white">4.9</span>
+<span class="text-xs text-[#617589]">(512)</span>
+</div>
+</div>
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight mb-3 group-hover:text-primary transition-colors cursor-pointer">
+                                    Du thuyền 5 sao Vịnh Hạ Long - Lan Hạ (2N1Đ)
+                                </h3>
+<div class="flex flex-wrap gap-4 mb-4">
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 2N1Đ
+                                    </div>
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">directions_boat</span> Du thuyền
+                                    </div>
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">restaurant</span> Ăn buffet
+                                    </div>
+</div>
+</div>
+<div class="flex items-end justify-between border-t border-[#f0f2f4] dark:border-gray-700 pt-4 mt-2">
+<div class="flex flex-col">
+<span class="text-primary text-xl font-bold">3.250.000₫</span>
+<span class="text-xs text-[#617589]">/ khách</span>
+</div>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-blue-600 text-white text-sm font-bold transition-all shadow-sm hover:shadow-md">
+                                    Xem chi tiết
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Tour Card 3 -->
+<div class="@container">
+<div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-stretch shadow-sm hover:shadow-md transition-shadow bg-white dark:bg-[#1a2632] overflow-hidden border border-gray-100 dark:border-gray-800">
+<div class="w-full @xl:w-[320px] bg-center bg-no-repeat bg-cover min-h-[240px] relative" data-alt="Sunset over the beautiful coastline of Phu Quoc island" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBtfK2NZgXh8nOXAKGi25uP2hJB9SKniBGcJwtzG1zixyw-MG8V9sClXfwky2H_Z1tX__LEv9tQrPQrs_wga5KyrfAitDlQM0b8w2DHKAs0tF1vCspqy533y5phfGsjekdK3_1d10N2kscnvPWUyMCI-Z3QMIvzzL8DCsR3zKNKZNdFlyov-0oGk3QE4mt092iWT8-co1IMyaNIylOhR1RGetPRlxQkPJVKp0zo-wkWNJX8Lg1JHwvEUijTsBRT2aM9cVS7PxWlIvDU");'>
+<div class="absolute top-3 left-3 bg-blue-500 text-white text-xs font-bold px-2 py-1 rounded">Bán chạy</div>
+<div class="absolute top-3 right-3 bg-black/40 hover:bg-red-500/80 p-2 rounded-full cursor-pointer transition-colors backdrop-blur-sm text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div class="flex w-full grow flex-col justify-between p-5 @xl:p-6">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#617589] dark:text-gray-400 text-sm font-semibold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Kiên Giang
+                                    </p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 text-[18px] fill-current">star</span>
+<span class="text-sm font-bold dark:text-white">4.7</span>
+<span class="text-xs text-[#617589]">(189)</span>
+</div>
+</div>
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight mb-3 group-hover:text-primary transition-colors cursor-pointer">
+                                    Combo nghỉ dưỡng 5* Phú Quốc - VinWonders &amp; Safari
+                                </h3>
+<div class="flex flex-wrap gap-4 mb-4">
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 3N2Đ
+                                    </div>
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">hotel</span> Resort 5*
+                                    </div>
+<div class="flex items-center gap-2 bg-[#f0f2f4] dark:bg-[#2a3642] px-3 py-1.5 rounded text-xs font-medium text-[#111418] dark:text-gray-300">
+<span class="material-symbols-outlined text-[16px]">attractions</span> Vé vui chơi
+                                    </div>
+</div>
+</div>
+<div class="flex items-end justify-between border-t border-[#f0f2f4] dark:border-gray-700 pt-4 mt-2">
+<div class="flex flex-col">
+<span class="text-sm text-[#617589] line-through">6.200.000₫</span>
+<span class="text-primary text-xl font-bold">4.890.000₫</span>
+<span class="text-xs text-[#617589]">/ khách</span>
+</div>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-blue-600 text-white text-sm font-bold transition-all shadow-sm hover:shadow-md">
+                                    Xem chi tiết
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center pt-6">
+<nav class="flex gap-2">
+<button class="size-10 flex items-center justify-center rounded-lg border border-[#dbe0e6] dark:border-gray-700 bg-white dark:bg-[#1a2632] text-[#111418] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-sm">chevron_left</span>
+</button>
+<button class="size-10 flex items-center justify-center rounded-lg bg-primary text-white font-bold">1</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-[#dbe0e6] dark:border-gray-700 bg-white dark:bg-[#1a2632] text-[#111418] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-700 font-medium">2</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-[#dbe0e6] dark:border-gray-700 bg-white dark:bg-[#1a2632] text-[#111418] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-700 font-medium">3</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-[#dbe0e6] dark:border-gray-700 bg-white dark:bg-[#1a2632] text-[#111418] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</nav>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Simple -->
+<footer class="bg-white dark:bg-[#1a2632] py-8 border-t border-[#f0f2f4] dark:border-[#2a3642]">
+<div class="px-4 lg:px-40 flex justify-center">
+<div class="max-w-[1440px] w-full grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-2 mb-4">
+<div class="size-8 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">travel_explore</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-xl font-bold">TravelApp</h2>
+</div>
+<p class="text-[#617589] dark:text-gray-400 text-sm max-w-sm">
+                        Mang đến cho bạn những trải nghiệm du lịch tuyệt vời nhất với giá cả hợp lý và dịch vụ chất lượng cao.
+                    </p>
+</div>
+<div>
+<h4 class="font-bold text-[#111418] dark:text-white mb-4">Về chúng tôi</h4>
+<ul class="space-y-2 text-sm text-[#617589] dark:text-gray-400">
+<li><a class="hover:text-primary" href="#">Giới thiệu</a></li>
+<li><a class="hover:text-primary" href="#">Tuyển dụng</a></li>
+<li><a class="hover:text-primary" href="#">Tin tức</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-[#111418] dark:text-white mb-4">Hỗ trợ</h4>
+<ul class="space-y-2 text-sm text-[#617589] dark:text-gray-400">
+<li><a class="hover:text-primary" href="#">Liên hệ</a></li>
+<li><a class="hover:text-primary" href="#">Chính sách bảo mật</a></li>
+<li><a class="hover:text-primary" href="#">Điều khoản sử dụng</a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

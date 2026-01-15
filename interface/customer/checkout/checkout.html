@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Thanh toán - TravelGo</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198cb3",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1c1f22",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .sticky-summary {
+            position: sticky;
+            top: 2rem;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-[#111617] dark:text-white transition-colors duration-200">
+    <!-- Top Navigation Bar -->
+    <header
+        class="border-b border-solid border-[#f0f3f4] dark:border-zinc-800 bg-white dark:bg-background-dark sticky top-0 z-50">
+        <div class="max-w-[1200px] mx-auto flex items-center justify-between px-6 py-4">
+            <div class="flex items-center gap-4 text-primary">
+                <div class="size-8">
+                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"
+                            fill="currentColor"></path>
+                    </svg>
+                </div>
+                <h2 class="text-[#111617] dark:text-white text-xl font-bold leading-tight tracking-tight">TravelGo</h2>
+            </div>
+            <div class="flex items-center gap-8">
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Khám phá</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Tour du lịch</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Khách sạn</a>
+                </nav>
+                <div class="flex gap-3">
+                    <button
+                        class="flex items-center justify-center rounded-xl h-10 w-10 bg-[#f0f3f4] dark:bg-zinc-800 text-[#111617] dark:text-white">
+                        <span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+                    </button>
+                    <button
+                        class="flex items-center justify-center rounded-xl h-10 w-10 bg-[#f0f3f4] dark:bg-zinc-800 text-[#111617] dark:text-white">
+                        <span class="material-symbols-outlined text-[20px]">person</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-[1200px] mx-auto px-6 py-8">
+        <!-- Breadcrumbs & Heading -->
+        <div class="mb-8">
+            <div class="flex items-center gap-2 mb-4">
+                <a class="text-[#647e87] dark:text-zinc-400 text-sm font-medium hover:text-primary" href="#">Trang
+                    chủ</a>
+                <span class="text-[#647e87] dark:text-zinc-600 text-sm">/</span>
+                <a class="text-[#647e87] dark:text-zinc-400 text-sm font-medium hover:text-primary" href="#">Giỏ
+                    hàng</a>
+                <span class="text-[#647e87] dark:text-zinc-600 text-sm">/</span>
+                <span class="text-primary text-sm font-medium">Thanh toán</span>
+            </div>
+            <h1 class="text-[#111617] dark:text-white text-4xl font-black leading-tight tracking-tight">Thanh toán</h1>
+            <p class="text-[#647e87] dark:text-zinc-400 text-base mt-2">Vui lòng kiểm tra lại thông tin và hoàn tất
+                thanh toán cho chuyến đi của bạn.</p>
+        </div>
+        <div class="flex flex-col lg:flex-row gap-12">
+            <!-- Left Column: Forms -->
+            <div class="flex-1 space-y-10">
+                <!-- Section 1: Contact Info -->
+                <section>
+                    <div class="flex items-center gap-3 mb-6">
+                        <span
+                            class="bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">1</span>
+                        <h2 class="text-xl font-bold">Thông tin liên hệ</h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <label class="flex flex-col">
+                            <span class="text-sm font-semibold mb-2 ml-1">Họ và tên</span>
+                            <input
+                                class="w-full rounded-xl border border-[#dce3e5] dark:border-zinc-700 bg-white dark:bg-zinc-900 focus:ring-2 focus:ring-primary/20 focus:border-primary h-14 px-4 text-base"
+                                placeholder="Nguyễn Văn A" type="text" />
+                        </label>
+                        <label class="flex flex-col">
+                            <span class="text-sm font-semibold mb-2 ml-1">Số điện thoại</span>
+                            <input
+                                class="w-full rounded-xl border border-[#dce3e5] dark:border-zinc-700 bg-white dark:bg-zinc-900 focus:ring-2 focus:ring-primary/20 focus:border-primary h-14 px-4 text-base"
+                                placeholder="0901 234 567" type="tel" />
+                        </label>
+                        <label class="flex flex-col md:col-span-2">
+                            <span class="text-sm font-semibold mb-2 ml-1">Email</span>
+                            <input
+                                class="w-full rounded-xl border border-[#dce3e5] dark:border-zinc-700 bg-white dark:bg-zinc-900 focus:ring-2 focus:ring-primary/20 focus:border-primary h-14 px-4 text-base"
+                                placeholder="example@email.com" type="email" />
+                        </label>
+                    </div>
+                </section>
+                <!-- Section 2: Payment Methods -->
+                <section>
+                    <div class="flex items-center gap-3 mb-6">
+                        <span
+                            class="bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">2</span>
+                        <h2 class="text-xl font-bold">Phương thức thanh toán</h2>
+                    </div>
+                    <div class="space-y-3">
+                        <!-- Credit Card -->
+                        <div
+                            class="border-2 border-primary bg-primary/5 rounded-xl p-4 flex items-start gap-4 cursor-pointer">
+                            <input checked="" class="mt-1 text-primary focus:ring-primary" name="payment"
+                                type="radio" />
+                            <div class="flex-1">
+                                <div class="flex justify-between items-center mb-4">
+                                    <p class="font-bold">Thẻ tín dụng / Ghi nợ</p>
+                                    <div class="flex gap-2">
+                                        <div
+                                            class="h-6 w-10 bg-zinc-200 dark:bg-zinc-800 rounded flex items-center justify-center text-[10px] font-bold">
+                                            VISA</div>
+                                        <div
+                                            class="h-6 w-10 bg-zinc-200 dark:bg-zinc-800 rounded flex items-center justify-center text-[10px] font-bold">
+                                            MASTER</div>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <input
+                                        class="col-span-2 w-full rounded-lg border-[#dce3e5] dark:border-zinc-700 dark:bg-zinc-900 h-12 px-4"
+                                        placeholder="Số thẻ" type="text" />
+                                    <input
+                                        class="w-full rounded-lg border-[#dce3e5] dark:border-zinc-700 dark:bg-zinc-900 h-12 px-4"
+                                        placeholder="MM/YY" type="text" />
+                                    <input
+                                        class="w-full rounded-lg border-[#dce3e5] dark:border-zinc-700 dark:bg-zinc-900 h-12 px-4"
+                                        placeholder="CVV" type="text" />
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Bank Transfer -->
+                        <div
+                            class="border border-[#dce3e5] dark:border-zinc-700 rounded-xl p-4 flex items-center gap-4 cursor-pointer hover:border-primary/50 transition-colors">
+                            <input class="text-primary focus:ring-primary" name="payment" type="radio" />
+                            <span class="material-symbols-outlined text-zinc-500">account_balance</span>
+                            <div class="flex-1">
+                                <p class="font-bold">Chuyển khoản ngân hàng</p>
+                                <p class="text-xs text-[#647e87]">Quét mã QR để thanh toán nhanh</p>
+                            </div>
+                        </div>
+                        <!-- E-Wallets -->
+                        <div
+                            class="border border-[#dce3e5] dark:border-zinc-700 rounded-xl p-4 flex items-center gap-4 cursor-pointer hover:border-primary/50 transition-colors">
+                            <input class="text-primary focus:ring-primary" name="payment" type="radio" />
+                            <span class="material-symbols-outlined text-zinc-500">account_balance_wallet</span>
+                            <div class="flex-1">
+                                <p class="font-bold">Ví điện tử</p>
+                                <p class="text-xs text-[#647e87]">Momo, ZaloPay, ShopeePay</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <div
+                    class="flex items-center gap-2 p-4 bg-yellow-50 dark:bg-yellow-900/10 border border-yellow-100 dark:border-yellow-900/20 rounded-xl">
+                    <span class="material-symbols-outlined text-yellow-600 dark:text-yellow-500">verified_user</span>
+                    <p class="text-sm text-yellow-800 dark:text-yellow-400">Thông tin thanh toán của bạn được mã hóa và
+                        bảo mật tuyệt đối theo tiêu chuẩn PCI-DSS.</p>
+                </div>
+            </div>
+            <!-- Right Column: Order Summary -->
+            <div class="w-full lg:w-[400px]">
+                <div
+                    class="sticky-summary bg-white dark:bg-zinc-900 border border-[#f0f3f4] dark:border-zinc-800 rounded-2xl shadow-sm overflow-hidden">
+                    <div class="relative h-48">
+                        <img alt="Hạ Long Bay" class="w-full h-full object-cover"
+                            data-alt="Breathtaking aerial view of limestone karsts in Ha Long Bay Vietnam"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSVQ9SiUzRjEgWN8D4rNLNufVVNpX2CJ6evjzbgR5JL6jBlyCA78yk0kVOPvDWeLi-ZR6_LyFeaR4H5jDQoyCFLpNB4bZc-82Ab67rR9Hm-hVqZlggRpx8Yvh7k7GOlB4PJp98AzPUTY4Le8swN1HSSs3p0PZNAHnaSZVtDih3baCH5HK_0fPVmljLsT7Is8t0uMrqXFh2Mmi4AkelpZ7wenR9C6ZnbRlrjlINCqF33sy6pN3pKx_XaJAG8WO9HDwkvXDG2VxGW2MX" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+                            <h3 class="text-white font-bold text-lg leading-tight">Khám phá Vịnh Hạ Long 2 ngày 1 đêm -
+                                Tàu 5 sao</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-6">
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3 text-sm text-[#647e87] dark:text-zinc-400">
+                                <span class="material-symbols-outlined text-base">calendar_today</span>
+                                <span>Khởi hành: 15/10/2023</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-[#647e87] dark:text-zinc-400">
+                                <span class="material-symbols-outlined text-base">group</span>
+                                <span>Hành khách: 2 Người lớn, 1 Trẻ em</span>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-dashed border-[#dce3e5] dark:border-zinc-800 space-y-3">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-[#647e87] dark:text-zinc-400">Giá người lớn (x2)</span>
+                                <span class="font-medium">6.400.000đ</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-[#647e87] dark:text-zinc-400">Giá trẻ em (x1)</span>
+                                <span class="font-medium">2.100.000đ</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-[#647e87] dark:text-zinc-400">Thuế &amp; phí phục vụ</span>
+                                <span class="font-medium">425.000đ</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <input
+                                class="flex-1 rounded-lg border-[#dce3e5] dark:border-zinc-700 dark:bg-zinc-800 px-3 h-10 text-sm"
+                                placeholder="Mã giảm giá" type="text" />
+                            <button class="bg-[#f0f3f4] dark:bg-zinc-800 px-4 rounded-lg text-sm font-bold">Áp
+                                dụng</button>
+                        </div>
+                        <div class="pt-6 border-t border-[#f0f3f4] dark:border-zinc-800 flex justify-between items-end">
+                            <div>
+                                <p class="text-xs text-[#647e87] dark:text-zinc-400 uppercase font-bold tracking-wider">
+                                    Tổng cộng</p>
+                                <p class="text-2xl font-black text-primary">8.925.000đ</p>
+                            </div>
+                            <p class="text-[10px] text-[#647e87] italic">Đã bao gồm VAT</p>
+                        </div>
+                        <button
+                            class="w-full bg-primary hover:bg-primary/90 text-white font-bold h-14 rounded-xl transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+                            <span>Thanh toán ngay</span>
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                        <div class="flex justify-center gap-4 grayscale opacity-50">
+                            <img alt="Visa" class="h-4" data-alt="Visa payment logo indicator"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvcA6IMi2WRjeGkk34OqYb9Aa7_U03_7OlnIAHFuqvn6YHiaTsyV9cbcRMkrmJufB7YFmN1_hxvxJ0sayF0mrPoT-ncXbnZzYmWhKpgFyN-akqvZ_JPCNgAyg5KkazZf-1TIHZbnTXWaXGJLUrEwrkhLEgqnXDYKNFf6xzjjHt4qg_F65Pj4oc4a-sZpihX_ISPiqc314LuzXuETaJTDWcns2Wvx0PmWGzIjn7NDDKmO7aTj3wwyOoE10a0pSHbxA8rLIUliS3ZwjU" />
+                            <img alt="Mastercard" class="h-4" data-alt="Mastercard payment logo indicator"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5o2QwwkFTa_LCgotEbdf_JI-5wclPRnwM-CQRv3HkHaBast1u2sLozsv7xQCf8EO1Zd3z-rVfcU7gS0klFG-UypAH1C0VUNrBqphgnB7BmLG6Lh0oMQXLDXi_WnS-HH9bPjzAlwIpAFlbbxBMVt5JHhv3UGTRGYDJ4ylrWL3Wm8B-b7OhIYI0ele4jYN7tk6AwV73BOUATo1y17tsBR15A11CI_xVc9tcxCtwMV-mujpsY9ioU9bI0WQhunasDtsvOnvK_PnCJPqh" />
+                            <div class="h-4 w-10 bg-zinc-400 rounded-sm"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="mt-20 border-t border-[#f0f3f4] dark:border-zinc-800 py-10">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2 text-[#647e87]">
+                <span class="material-symbols-outlined text-lg">verified</span>
+                <span class="text-sm">Hệ thống đặt vé an toàn &amp; tin cậy</span>
+            </div>
+            <div class="flex gap-8 text-sm text-[#647e87]">
+                <a class="hover:text-primary" href="#">Điều khoản sử dụng</a>
+                <a class="hover:text-primary" href="#">Chính sách bảo mật</a>
+                <a class="hover:text-primary" href="#">Trung tâm hỗ trợ</a>
+            </div>
+            <p class="text-sm text-[#647e87]">© 2023 TravelGo. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

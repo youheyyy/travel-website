@@ -1,0 +1,13 @@
+import React from 'react';
+
+interface LogoProps {
+  className?: string;
+}
+
+export const Logo: React.FC<LogoProps> = ({ className = "size-8" }) => (
+  <div className={`${className} text-primary`}>
+    <svg className="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor" />
+    </svg>
+  </div>
+);

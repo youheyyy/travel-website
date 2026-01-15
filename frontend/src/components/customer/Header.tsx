@@ -34,7 +34,7 @@ export const Header: React.FC = () => {
     }
 
     // Prepend backend URL
-    const backendUrl = process.env.REACT_APP_API_URL?.replace('/api', '') || 'http://localhost:5000';
+    const backendUrl = process.env.REACT_APP_BASE_URL || process.env.REACT_APP_API_URL?.replace('/api', '') || 'http://localhost:5000';
     return `${backendUrl}${avatarUrl}`;
   };
 
